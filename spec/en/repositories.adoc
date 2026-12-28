@@ -41,6 +41,14 @@ The `groupId` then matches the package, as the link:https://maven.apache.org/gui
 An archive file name holds only the `artifactId` and the version.
 The prefix keeps that file name unique in a folder of dependencies.
 
+[NOTE]
+====
+This note is informative.
+A Public Sector Capability takes the `groupId` and root package `org.fpsot.psc.<id>`, as CAP-001 sets.
+The registry capability, for example, uses the `groupId` `org.fpsot.psc.registry`.
+To confirm in the next minor: NAM-021 and NAM-023 allow the segment `psc` before the topic.
+====
+
 == References
 
 === Informative
@@ -56,4 +64,5 @@ The prefix keeps that file name unique in a folder of dependencies.
 |0.1.0 |2026-11-04 |First version.
 |0.2.0 |2026-11-04 |Linked outside standards and added references.
 |0.3.0 |2026-11-07 |The Maven naming guide is now listed as not dated, because its page shows only a daily publishing stamp. NAM-020 adds the repository kinds `psc` and `template`.
+|0.5.3 |Unreleased |A note under NAM-023 gives the `groupId` of a Public Sector Capability, such as `org.fpsot.psc.registry`.
 |===

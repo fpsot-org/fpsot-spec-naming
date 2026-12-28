@@ -41,6 +41,14 @@ Le `groupId` concorde alors avec le paquetage, comme le conseillent les link:htt
 Le nom d'un fichier d'archive contient seulement l'`artifactId` et la version.
 Le préfixe garde ce nom unique dans un dossier de dépendances.
 
+[NOTE]
+====
+Cette note est informative.
+Une capacité du secteur public prend le `groupId` et le paquetage racine `org.fpsot.psc.<id>`, comme le fixe CAP-001.
+La capacité de registre, par exemple, utilise le `groupId` `org.fpsot.psc.registry`.
+À confirmer dans la prochaine version mineure : NAM-021 et NAM-023 permettent le segment `psc` avant le sujet.
+====
+
 == Références
 
 === Références informatives
@@ -56,4 +64,5 @@ Le préfixe garde ce nom unique dans un dossier de dépendances.
 |0.1.0 |2026-11-04 |Première version.
 |0.2.0 |2026-11-04 |Liens vers les normes externes et références ajoutées.
 |0.3.0 |2026-11-07 |Le guide de nommage de Maven figure maintenant comme non daté, car sa page ne montre qu'une date de publication quotidienne. L'exigence NAM-020 ajoute les genres de dépôt `psc` et `template`.
+|0.5.3 |Non publiée |Une note sous NAM-023 donne le `groupId` d'une capacité du secteur public, comme `org.fpsot.psc.registry`.
 |===
