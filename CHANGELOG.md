@@ -6,6 +6,12 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.5.3] - 2026-12-30
+
+### Fixed
+
+- A note under NAM-023 gives the `groupId` of a Public Sector Capability, `org.fpsot.psc.<id>` as CAP-001 sets, with the example `org.fpsot.psc.registry`. NAM-021 and NAM-023 allowing the segment `psc` is to confirm in the next minor. No rule changes.
+
 ## [0.5.2] - 2026-11-22
 
 ### Added
