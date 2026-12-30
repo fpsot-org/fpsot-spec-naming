@@ -64,5 +64,5 @@ La capacité de registre, par exemple, utilise le `groupId` `org.fpsot.psc.regis
 |0.1.0 |2026-11-04 |Première version.
 |0.2.0 |2026-11-04 |Liens vers les normes externes et références ajoutées.
 |0.3.0 |2026-11-07 |Le guide de nommage de Maven figure maintenant comme non daté, car sa page ne montre qu'une date de publication quotidienne. L'exigence NAM-020 ajoute les genres de dépôt `psc` et `template`.
-|0.5.3 |Non publiée |Une note sous NAM-023 donne le `groupId` d'une capacité du secteur public, comme `org.fpsot.psc.registry`.
+|0.5.3 |2026-12-30 |Une note sous NAM-023 donne le `groupId` d'une capacité du secteur public, comme `org.fpsot.psc.registry`.
 |===
